@@ -53,15 +53,9 @@ I write the mechanism by hand first (the loop, the tool registry, the failure pa
 
 <sub>`ReAct-Agent-3-Ways`</sub> one agent, three stacks · <sub>`SSE_rag_chatbot`</sub> streaming chat with a hand-rolled retriever · <sub>`Linux_code`</sub> notes on the pipe layer, from syscall to wait queue · <sub>`CPP-basic`</sub> C++ practice
 
-### GitHub
-
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Xenithor&show_icons=true&hide_border=true&hide_rank=true&count_private=true&title_color=0969DA&icon_color=0969DA&text_color=57606A&bg_color=FFFFFF" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xenithor&layout=compact&hide_border=true&langs_count=6&title_color=0969DA&text_color=57606A&bg_color=FFFFFF" alt="Top languages" />
-</p>
-
-<p align="center">
-  <sub>Open to internship opportunities in AI application development or C++ backend. Reach me through <a href="https://github.com/Xenithor">GitHub</a>.</sub>
+  <sub>Undergrad in software engineering · looking for an internship in AI application development or C++ backend<br/>
+  Reach me on <a href="https://github.com/Xenithor">GitHub</a></sub>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=E6EDF3&height=90&section=footer" width="100%" alt="" />
