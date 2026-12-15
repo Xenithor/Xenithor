@@ -53,6 +53,12 @@ I write the mechanism by hand first (the loop, the tool registry, the failure pa
 
 <sub>`ReAct-Agent-3-Ways`</sub> one agent, three stacks · <sub>`SSE_rag_chatbot`</sub> streaming chat with a hand-rolled retriever · <sub>`Linux_code`</sub> notes on the pipe layer, from syscall to wait queue · <sub>`CPP-basic`</sub> C++ practice
 
+### Languages
+
+<p align="center">
+  <img width="460" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xenithor&layout=compact&hide_border=true&langs_count=4&hide=Makefile,Shell&title_color=0969DA&text_color=57606A&bg_color=FFFFFF" alt="Languages I write" />
+</p>
+
 <p align="center">
   <sub>Undergrad in software engineering · looking for an internship in AI application development or C++ backend<br/>
   Reach me on <a href="https://github.com/Xenithor">GitHub</a></sub>
