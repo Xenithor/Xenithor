@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="28" viewBox="0 0 270 28" role="img" aria-label="currently: agent reliability and evals">
+  <rect x="0.5" y="0.5" width="269" height="27" rx="13.5" fill="#F6F8FA" stroke="#D0D7DE"/>
+  <circle cx="16" cy="14" r="4" fill="#1A7F37"/>
+  <circle cx="16" cy="14" r="4" fill="none" stroke="#1A7F37" stroke-width="1.5" opacity="0.6">
+    <animate attributeName="r" values="4;9" dur="2.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;0" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="30" y="18" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">currently · agent reliability &amp; evals</text>
+</svg>

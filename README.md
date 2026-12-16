@@ -4,6 +4,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3400&pause=900&color=57606A&center=true&vCenter=true&width=620&lines=I+build+agents+that+survive+production;Hand-written+loops+first%2C+frameworks+second;Every+release+has+to+pass+an+eval+gate" alt="Typing SVG" />
 
+<img src="./assets/status.svg" width="270" alt="currently: agent reliability and evals" />
+
 [![GitHub](https://img.shields.io/badge/-Xenithor-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Xenithor)
 [![Repos](https://img.shields.io/badge/-12%20public%20repos-0969DA?style=flat-square)](https://github.com/Xenithor?tab=repositories)
 [![Open to](https://img.shields.io/badge/-open%20to%20internship-0969DA?style=flat-square)](https://github.com/Xenithor)

@@ -1,4 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="104" viewBox="0 0 520 104" role="img" aria-label="Xenithor">
-  <text x="0" y="72" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-1" fill="#0969DA">Xenithor</text>
-  <rect x="0" y="86" width="316" height="3" rx="1.5" fill="#0969DA"/>
+  <defs>
+    <mask id="nameMask">
+      <text x="0" y="72" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-1" fill="#ffffff">Xenithor</text>
+    </mask>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7FB8FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#D6E9FF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#7FB8FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.9s" begin="0s" fill="freeze"/>
+    <text x="0" y="72" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-1" fill="#0969DA">Xenithor</text>
+  </g>
+
+  <g mask="url(#nameMask)">
+    <rect x="-180" y="0" width="140" height="104" fill="url(#shine)">
+      <animate attributeName="x" values="-180;520" dur="7s" begin="1.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="0" y="86" width="0" height="3" rx="1.5" fill="#0969DA">
+    <animate attributeName="width" from="0" to="316" dur="0.9s" begin="0.35s" fill="freeze"/>
+  </rect>
 </svg>
