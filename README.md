@@ -37,14 +37,15 @@ I write the mechanism by hand first (the loop, the tool registry, the failure pa
 
 ### Selected projects
 
-| Project | What it does | Proof |
-|:--|:--|:--|
-| **[agent-tool-runtime](https://github.com/Xenithor/agent-tool-runtime)** | Tool-calling backend: models call real APIs (orders, stock, refunds), with an idempotency key, circuit breaker with fallback model, and every call persisted | `100/100` success · `1.01` rounds/call · `0%` tool timeout (129 calls) · `95%` self-healing on missing args |
-| **[agent-ops-platform](https://github.com/Xenithor/agent-ops-platform)** | LangGraph agent taken from "it runs" to "it ships": eval gate, event-level trace replay, human approval on risky tools, canary by session hash, one-click rollback | `50` graded eval cases · `4` tools · approval via `interrupt()` · `v1/v2` canary |
-| **[multi-agent-code-review](https://github.com/Xenithor/multi-agent-code-review)** | Reviewer → verifier → summarizer pipeline: findings must survive verification, a full rejection sends the task back for re-review | `3` agents · `4` read-only tools · max `2` re-review rounds · LLM-as-judge |
-| **[agent-debug-console](https://github.com/Xenithor/agent-debug-console)** | Zero-dependency local console for Python agents: timeline, per-step waterfall, replay, and automatic PASS/FAIL on expected tool chains | standard library only · single-file SQLite · `3` hooks to integrate |
-| **[prompt-ab-platform](https://github.com/Xenithor/prompt-ab-platform)** | Prompt versioning CLI: register → diff → evaluate → release → rollback → verify, with sha256 fingerprints across the whole chain | `20`-case A/B at `temperature=0` · refusal `0 → 100%` · tokens `−70%` |
-| **[llm-context-trim](https://github.com/Xenithor/llm-context-trim)** | Layered context trimming (system → pinned → last 8 turns → rolling summary → drop) with a three-table cost ledger and independent reconciliation | `>2%` mismatch alert · Redis-cached summaries · idempotent reruns |
+| Project | Proof |
+|:--|:--|
+| **[agent-tool-runtime](https://github.com/Xenithor/agent-tool-runtime)**<br><sub>Tool-calling backend over real APIs (orders, stock, refunds): idempotency key, circuit breaker with fallback model, every call persisted.</sub> | `100/100` success · `1.01` rounds/call · `0%` tool timeout · `95%` self-healing |
+| **[Linux_code](https://github.com/Xenithor/Linux_code)**<br><sub>C++ systems and networking lab: TCP/UDP servers (echo, dict, multi-client chat) plus hand-rolled sync primitives — mutex/cond wrappers, thread pool, blocking and ring queue, shared memory, named pipes.</sub> | `68` source files · `TCP / UDP` servers · `thread pool` · `shared memory` · `FIFO` |
+| **[agent-ops-platform](https://github.com/Xenithor/agent-ops-platform)**<br><sub>LangGraph agent taken from "it runs" to "it ships": eval gate, event-level trace replay, human approval on risky tools, canary by session hash, one-click rollback.</sub> | `50` graded eval cases · `4` tools · approval via `interrupt()` · `v1/v2` canary |
+| **[multi-agent-code-review](https://github.com/Xenithor/multi-agent-code-review)**<br><sub>Reviewer → verifier → summarizer pipeline: findings must survive verification, a full rejection sends the task back for re-review.</sub> | `3` agents · `4` read-only tools · max `2` rounds · LLM-as-judge |
+| **[agent-debug-console](https://github.com/Xenithor/agent-debug-console)**<br><sub>Zero-dependency local console for Python agents: timeline, per-step waterfall, replay, and automatic PASS/FAIL on expected tool chains.</sub> | stdlib only · single-file SQLite · `3` hooks |
+| **[prompt-ab-platform](https://github.com/Xenithor/prompt-ab-platform)**<br><sub>Prompt versioning CLI: register → diff → evaluate → release → rollback → verify, with sha256 fingerprints across the whole chain.</sub> | `20`-case A/B at `temperature=0` · refusal `0 → 100%` · tokens `−70%` |
+| **[llm-context-trim](https://github.com/Xenithor/llm-context-trim)**<br><sub>Layered context trimming (system → pinned → last 8 turns → rolling summary → drop) with a three-table cost ledger and independent reconciliation.</sub> | `>2%` mismatch alert · Redis-cached summaries · idempotent reruns |
 
 ### How I work
 
@@ -54,7 +55,7 @@ I write the mechanism by hand first (the loop, the tool registry, the failure pa
 
 ### Elsewhere
 
-<sub>`ReAct-Agent-3-Ways`</sub> one agent, three stacks · <sub>`SSE_rag_chatbot`</sub> streaming chat with a hand-rolled retriever · <sub>`Linux_code`</sub> notes on the pipe layer, from syscall to wait queue · <sub>`CPP-basic`</sub> C++ practice
+<sub>`ReAct-Agent-3-Ways`</sub> one agent, three stacks · <sub>`SSE_rag_chatbot`</sub> streaming chat with a hand-rolled retriever · <sub>`CPP-basic`</sub> C++ practice
 
 ### Languages
 
